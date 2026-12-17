@@ -1,10 +1,10 @@
 [tools]
 just = "1.59.0"
-node = "26.14.0"
+node = "26.15.0"
 "npm:typescript" = "7.0.2"
 biome = "2.6.2"
-claude = "2.1.335"
-lefthook = "2.2.4"
+claude = "2.1.346"
+lefthook = "2.3.2"
 actionlint = "1.7.12"
 zizmor = "1.33.1"
 
